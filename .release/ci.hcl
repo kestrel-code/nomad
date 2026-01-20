@@ -26,7 +26,7 @@ event "build" {
   action "build" {
     organization = "hashicorp"
     repository   = "nomad"
-    workflow     = "build"
+    workflow     = "crt-Release me please"
   }
 }
 
